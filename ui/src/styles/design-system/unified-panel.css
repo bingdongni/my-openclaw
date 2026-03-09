@@ -1,0 +1,522 @@
+/**
+ * @file unified-panel.css
+ * @description Unified Panel Styles
+ * @zh 统一管理面板样式
+ */
+
+/* ==========================================================================
+   Layout / 布局
+   ========================================================================== */
+.unified-panel {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  background: var(--oc-color-bg);
+  color: var(--oc-color-text);
+}
+
+.unified-panel-sidebar {
+  width: var(--oc-sidebar-width);
+  min-width: var(--oc-sidebar-width);
+  height: 100%;
+  background: var(--oc-color-bg-elevated);
+  border-right: 1px solid var(--oc-color-border);
+  display: flex;
+  flex-direction: column;
+  transition: all var(--oc-transition-normal);
+}
+
+.unified-panel-sidebar.collapsed {
+  width: var(--oc-sidebar-collapsed-width);
+  min-width: var(--oc-sidebar-collapsed-width);
+}
+
+.unified-panel-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.unified-panel-header {
+  height: var(--oc-header-height);
+  min-height: var(--oc-header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--oc-spacing-6);
+  background: var(--oc-color-bg-elevated);
+  border-bottom: 1px solid var(--oc-color-border);
+}
+
+.unified-panel-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--oc-spacing-6);
+}
+
+/* ==========================================================================
+   Sidebar Header / 侧边栏头部
+   ========================================================================== */
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--oc-spacing-4);
+  border-bottom: 1px solid var(--oc-color-border);
+}
+
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-spacing-3);
+}
+
+.sidebar-logo-icon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, var(--oc-color-primary-500), var(--oc-color-accent-purple));
+  border-radius: var(--oc-radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: var(--oc-font-weight-bold);
+}
+
+.sidebar-logo-text {
+  font-size: var(--oc-font-size-lg);
+  font-weight: var(--oc-font-weight-bold);
+  color: var(--oc-color-text);
+}
+
+.sidebar-collapsed .sidebar-logo-text {
+  display: none;
+}
+
+.sidebar-toggle {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--oc-color-text-muted);
+  border-radius: var(--oc-radius-sm);
+  cursor: pointer;
+  transition: all var(--oc-transition-fast);
+}
+
+.sidebar-toggle:hover {
+  background: var(--oc-color-bg-subtle);
+  color: var(--oc-color-text);
+}
+
+/* ==========================================================================
+   Navigation / 导航
+   ========================================================================== */
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--oc-spacing-3);
+}
+
+.nav-section {
+  margin-bottom: var(--oc-spacing-5);
+}
+
+.nav-section-title {
+  padding: var(--oc-spacing-2) var(--oc-spacing-3);
+  font-size: var(--oc-font-size-xs);
+  font-weight: var(--oc-font-weight-semibold);
+  color: var(--oc-color-text-subtle);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sidebar-collapsed .nav-section-title {
+  display: none;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-spacing-3);
+  padding: var(--oc-spacing-3);
+  margin-bottom: var(--oc-spacing-1);
+  font-size: var(--oc-font-size-sm);
+  font-weight: var(--oc-font-weight-medium);
+  color: var(--oc-color-text-muted);
+  border-radius: var(--oc-radius-md);
+  cursor: pointer;
+  transition: all var(--oc-transition-fast);
+  text-decoration: none;
+}
+
+.nav-item:hover {
+  background: var(--oc-color-bg-subtle);
+  color: var(--oc-color-text);
+}
+
+.nav-item.active {
+  background: var(--oc-color-primary-50);
+  color: var(--oc-color-primary-700);
+}
+
+[data-theme="dark"] .nav-item.active {
+  background: rgba(14, 165, 233, 0.15);
+  color: var(--oc-color-primary-400);
+}
+
+.nav-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.nav-label {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-collapsed .nav-label {
+  display: none;
+}
+
+.nav-badge {
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  font-size: 11px;
+  font-weight: var(--oc-font-weight-semibold);
+  background: var(--oc-color-error);
+  color: white;
+  border-radius: var(--oc-radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   Header / 头部
+   ========================================================================== */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-spacing-4);
+}
+
+.header-title {
+  font-size: var(--oc-font-size-xl);
+  font-weight: var(--oc-font-weight-semibold);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-spacing-3);
+}
+
+.header-action {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  background: transparent;
+  color: var(--oc-color-text-muted);
+  border-radius: var(--oc-radius-md);
+  cursor: pointer;
+  transition: all var(--oc-transition-fast);
+}
+
+.header-action:hover {
+  background: var(--oc-color-bg-subtle);
+  color: var(--oc-color-text);
+}
+
+/* ==========================================================================
+   Language Selector / 语言选择器
+   ========================================================================== */
+.language-selector {
+  position: relative;
+}
+
+.language-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  margin-top: var(--oc-spacing-2);
+  min-width: 200px;
+  background: var(--oc-color-bg-elevated);
+  border: 1px solid var(--oc-color-border);
+  border-radius: var(--oc-radius-lg);
+  box-shadow: var(--oc-shadow-lg);
+  z-index: var(--oc-z-popover);
+  animation: fadeIn var(--oc-transition-fast);
+}
+
+.language-option {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-spacing-3);
+  padding: var(--oc-spacing-3) var(--oc-spacing-4);
+  cursor: pointer;
+  transition: background var(--oc-transition-fast);
+}
+
+.language-option:first-child {
+  border-radius: var(--oc-radius-lg) var(--oc-radius-lg) 0 0;
+}
+
+.language-option:last-child {
+  border-radius: 0 0 var(--oc-radius-lg) var(--oc-radius-lg);
+}
+
+.language-option:hover {
+  background: var(--oc-color-bg-subtle);
+}
+
+.language-option.active {
+  background: var(--oc-color-primary-50);
+  color: var(--oc-color-primary-700);
+}
+
+[data-theme="dark"] .language-option.active {
+  background: rgba(14, 165, 233, 0.15);
+}
+
+.language-code {
+  font-weight: var(--oc-font-weight-medium);
+  min-width: 50px;
+}
+
+.language-name {
+  flex: 1;
+  color: var(--oc-color-text-muted);
+  font-size: var(--oc-font-size-sm);
+}
+
+.language-native {
+  font-size: var(--oc-font-size-sm);
+}
+
+/* ==========================================================================
+   Content Panels / 内容面板
+   ========================================================================== */
+.panel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--oc-spacing-4);
+}
+
+.panel-card {
+  background: var(--oc-color-bg-elevated);
+  border: 1px solid var(--oc-color-border);
+  border-radius: var(--oc-radius-lg);
+  padding: var(--oc-spacing-5);
+  transition: all var(--oc-transition-fast);
+}
+
+.panel-card:hover {
+  border-color: var(--oc-color-primary-300);
+  box-shadow: var(--oc-shadow-md);
+}
+
+.panel-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--oc-spacing-4);
+}
+
+.panel-card-icon {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--oc-color-primary-50);
+  color: var(--oc-color-primary-600);
+  border-radius: var(--oc-radius-lg);
+}
+
+[data-theme="dark"] .panel-card-icon {
+  background: rgba(14, 165, 233, 0.15);
+}
+
+.panel-card-title {
+  font-size: var(--oc-font-size-lg);
+  font-weight: var(--oc-font-weight-semibold);
+  margin-bottom: var(--oc-spacing-1);
+}
+
+.panel-card-description {
+  font-size: var(--oc-font-size-sm);
+  color: var(--oc-color-text-muted);
+  line-height: var(--oc-line-height-relaxed);
+}
+
+.panel-card-actions {
+  display: flex;
+  gap: var(--oc-spacing-2);
+  margin-top: var(--oc-spacing-4);
+}
+
+/* ==========================================================================
+   Status Cards / 状态卡片
+   ========================================================================== */
+.status-card {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-spacing-4);
+  padding: var(--oc-spacing-4);
+  background: var(--oc-color-bg-elevated);
+  border: 1px solid var(--oc-color-border);
+  border-radius: var(--oc-radius-lg);
+}
+
+.status-card-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--oc-radius-lg);
+}
+
+.status-card-icon.success {
+  background: var(--oc-color-success-light);
+  color: var(--oc-color-success);
+}
+
+.status-card-icon.warning {
+  background: var(--oc-color-warning-light);
+  color: var(--oc-color-warning);
+}
+
+.status-card-icon.error {
+  background: var(--oc-color-error-light);
+  color: var(--oc-color-error);
+}
+
+.status-card-icon.info {
+  background: var(--oc-color-info-light);
+  color: var(--oc-color-info);
+}
+
+.status-card-content {
+  flex: 1;
+}
+
+.status-card-title {
+  font-size: var(--oc-font-size-sm);
+  color: var(--oc-color-text-muted);
+}
+
+.status-card-value {
+  font-size: var(--oc-font-size-2xl);
+  font-weight: var(--oc-font-weight-bold);
+}
+
+/* ==========================================================================
+   Form Styles / 表单样式
+   ========================================================================== */
+.form-section {
+  margin-bottom: var(--oc-spacing-6);
+}
+
+.form-section-title {
+  font-size: var(--oc-font-size-lg);
+  font-weight: var(--oc-font-weight-semibold);
+  margin-bottom: var(--oc-spacing-4);
+  padding-bottom: var(--oc-spacing-2);
+  border-bottom: 1px solid var(--oc-color-border);
+}
+
+.form-row {
+  display: flex;
+  gap: var(--oc-spacing-4);
+  margin-bottom: var(--oc-spacing-4);
+}
+
+.form-row > * {
+  flex: 1;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--oc-spacing-3);
+  margin-top: var(--oc-spacing-6);
+  padding-top: var(--oc-spacing-4);
+  border-top: 1px solid var(--oc-color-border);
+}
+
+/* ==========================================================================
+   Empty State / 空状态
+   ========================================================================== */
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--oc-spacing-12);
+  text-align: center;
+}
+
+.empty-state-icon {
+  width: 64px;
+  height: 64px;
+  margin-bottom: var(--oc-spacing-4);
+  color: var(--oc-color-text-subtle);
+  opacity: 0.5;
+}
+
+.empty-state-title {
+  font-size: var(--oc-font-size-xl);
+  font-weight: var(--oc-font-weight-semibold);
+  margin-bottom: var(--oc-spacing-2);
+}
+
+.empty-state-description {
+  font-size: var(--oc-font-size-base);
+  color: var(--oc-color-text-muted);
+  max-width: 400px;
+  margin-bottom: var(--oc-spacing-6);
+}
+
+/* ==========================================================================
+   Responsive / 响应式
+   ========================================================================== */
+@media (max-width: 768px) {
+  .unified-panel-sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    z-index: var(--oc-z-fixed);
+    transform: translateX(-100%);
+    transition: transform var(--oc-transition-normal);
+  }
+
+  .unified-panel-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .unified-panel-sidebar.collapsed {
+    transform: translateX(-100%);
+  }
+
+  .panel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    flex-direction: column;
+  }
+}

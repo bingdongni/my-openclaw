@@ -1,0 +1,683 @@
+/**
+ * @file components.css
+ * @description Design System Components
+ * @zh 设计系统组件样式
+ */
+
+/* ==========================================================================
+   Base Button / 基础按钮
+   ========================================================================== */
+.oc-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--oc-spacing-2);
+  font-family: var(--oc-font-sans);
+  font-weight: var(--oc-font-weight-medium);
+  border: none;
+  border-radius: var(--oc-radius-md);
+  cursor: pointer;
+  transition: all var(--oc-transition-fast);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.oc-btn:focus {
+  outline: 2px solid var(--oc-color-primary-500);
+  outline-offset: 2px;
+}
+
+.oc-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Button Sizes */
+.oc-btn-sm {
+  height: var(--oc-button-height-sm);
+  padding: 0 var(--oc-button-padding-x-sm);
+  font-size: var(--oc-font-size-sm);
+}
+
+.oc-btn-md {
+  height: var(--oc-button-height-md);
+  padding: 0 var(--oc-button-padding-x-md);
+  font-size: var(--oc-font-size-base);
+}
+
+.oc-btn-lg {
+  height: var(--oc-button-height-lg);
+  padding: 0 var(--oc-button-padding-x-lg);
+  font-size: var(--oc-font-size-lg);
+}
+
+/* Button Variants */
+.oc-btn-primary {
+  background: var(--oc-color-primary-600);
+  color: white;
+}
+
+.oc-btn-primary:hover:not(:disabled) {
+  background: var(--oc-color-primary-700);
+  box-shadow: var(--oc-shadow-md);
+}
+
+.oc-btn-secondary {
+  background: var(--oc-color-bg-elevated);
+  color: var(--oc-color-text);
+  border: 1px solid var(--oc-color-border);
+}
+
+.oc-btn-secondary:hover:not(:disabled) {
+  background: var(--oc-color-bg-subtle);
+  border-color: var(--oc-color-primary-500);
+}
+
+.oc-btn-ghost {
+  background: transparent;
+  color: var(--oc-color-text);
+}
+
+.oc-btn-ghost:hover:not(:disabled) {
+  background: var(--oc-color-bg-subtle);
+}
+
+.oc-btn-danger {
+  background: var(--oc-color-error);
+  color: white;
+}
+
+.oc-btn-danger:hover:not(:disabled) {
+  background: #dc2626;
+}
+
+/* ==========================================================================
+   Input / 输入框
+   ========================================================================== */
+.oc-input {
+  width: 100%;
+  height: var(--oc-input-height);
+  padding: var(--oc-input-padding-y) var(--oc-input-padding-x);
+  font-family: var(--oc-font-sans);
+  font-size: var(--oc-font-size-base);
+  color: var(--oc-color-text);
+  background: var(--oc-color-bg);
+  border: 1px solid var(--oc-color-border);
+  border-radius: var(--oc-radius-md);
+  transition: all var(--oc-transition-fast);
+}
+
+.oc-input:focus {
+  outline: none;
+  border-color: var(--oc-color-primary-500);
+  box-shadow: 0 0 0 3px var(--oc-color-primary-100);
+}
+
+.oc-input::placeholder {
+  color: var(--oc-color-text-subtle);
+}
+
+.oc-input-error {
+  border-color: var(--oc-color-error);
+}
+
+.oc-input-error:focus {
+  box-shadow: 0 0 0 3px var(--oc-color-error-light);
+}
+
+/* ==========================================================================
+   Select / 下拉选择
+   ========================================================================== */
+.oc-select {
+  appearance: none;
+  width: 100%;
+  height: var(--oc-input-height);
+  padding: var(--oc-input-padding-y) var(--oc-input-padding-x);
+  padding-right: 40px;
+  font-family: var(--oc-font-sans);
+  font-size: var(--oc-font-size-base);
+  color: var(--oc-color-text);
+  background: var(--oc-color-bg);
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 8px center;
+  background-repeat: no-repeat;
+  background-size: 20px;
+  border: 1px solid var(--oc-color-border);
+  border-radius: var(--oc-radius-md);
+  cursor: pointer;
+  transition: all var(--oc-transition-fast);
+}
+
+.oc-select:focus {
+  outline: none;
+  border-color: var(--oc-color-primary-500);
+  box-shadow: 0 0 0 3px var(--oc-color-primary-100);
+}
+
+/* ==========================================================================
+   Card / 卡片
+   ========================================================================== */
+.oc-card {
+  background: var(--oc-color-bg-elevated);
+  border: 1px solid var(--oc-color-border-subtle);
+  border-radius: var(--oc-card-radius);
+  padding: var(--oc-card-padding);
+  box-shadow: var(--oc-shadow-sm);
+  transition: all var(--oc-transition-normal);
+}
+
+.oc-card:hover {
+  box-shadow: var(--oc-shadow-md);
+  border-color: var(--oc-color-border);
+}
+
+.oc-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--oc-spacing-4);
+  padding-bottom: var(--oc-spacing-3);
+  border-bottom: 1px solid var(--oc-color-border-subtle);
+}
+
+.oc-card-title {
+  font-size: var(--oc-font-size-lg);
+  font-weight: var(--oc-font-weight-semibold);
+  color: var(--oc-color-text);
+  margin: 0;
+}
+
+.oc-card-content {
+  color: var(--oc-color-text-muted);
+}
+
+.oc-card-footer {
+  margin-top: var(--oc-spacing-4);
+  padding-top: var(--oc-spacing-3);
+  border-top: 1px solid var(--oc-color-border-subtle);
+}
+
+/* ==========================================================================
+   Badge / 徽章
+   ========================================================================== */
+.oc-badge {
+  display: inline-flex;
+  align-items: center;
+  height: var(--oc-badge-height);
+  padding: 0 var(--oc-badge-padding-x);
+  font-size: var(--oc-font-size-xs);
+  font-weight: var(--oc-font-weight-medium);
+  border-radius: var(--oc-radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.oc-badge-success {
+  background: var(--oc-color-success-light);
+  color: #065f46;
+}
+
+.oc-badge-warning {
+  background: var(--oc-color-warning-light);
+  color: #92400e;
+}
+
+.oc-badge-error {
+  background: var(--oc-color-error-light);
+  color: #991b1b;
+}
+
+.oc-badge-info {
+  background: var(--oc-color-info-light);
+  color: #1e40af;
+}
+
+.oc-badge-neutral {
+  background: var(--oc-color-bg-subtle);
+  color: var(--oc-color-text-muted);
+}
+
+/* ==========================================================================
+   Tabs / 标签页
+   ========================================================================== */
+.oc-tabs {
+  display: flex;
+  gap: var(--oc-spacing-1);
+  border-bottom: 1px solid var(--oc-color-border);
+  padding-bottom: 0;
+}
+
+.oc-tab {
+  padding: var(--oc-spacing-3) var(--oc-spacing-4);
+  font-size: var(--oc-font-size-sm);
+  font-weight: var(--oc-font-weight-medium);
+  color: var(--oc-color-text-muted);
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all var(--oc-transition-fast);
+}
+
+.oc-tab:hover {
+  color: var(--oc-color-text);
+}
+
+.oc-tab-active {
+  color: var(--oc-color-primary-600);
+  border-bottom-color: var(--oc-color-primary-600);
+}
+
+/* ==========================================================================
+   Modal / 模态框
+   ========================================================================== */
+.oc-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgb(0 0 0 / 0.5);
+  backdrop-filter: blur(4px);
+  z-index: var(--oc-z-modal-backdrop);
+  animation: fadeIn var(--oc-transition-fast);
+}
+
+.oc-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 500px;
+  max-height: 90vh;
+  background: var(--oc-color-bg-elevated);
+  border-radius: var(--oc-radius-xl);
+  box-shadow: var(--oc-shadow-xl);
+  z-index: var(--oc-z-modal);
+  animation: slideUp var(--oc-transition-normal);
+  overflow: hidden;
+}
+
+.oc-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--oc-spacing-4) var(--oc-spacing-6);
+  border-bottom: 1px solid var(--oc-color-border);
+}
+
+.oc-modal-title {
+  font-size: var(--oc-font-size-xl);
+  font-weight: var(--oc-font-weight-semibold);
+  margin: 0;
+}
+
+.oc-modal-body {
+  padding: var(--oc-spacing-6);
+  overflow-y: auto;
+  max-height: calc(90vh - 140px);
+}
+
+.oc-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--oc-spacing-3);
+  padding: var(--oc-spacing-4) var(--oc-spacing-6);
+  border-top: 1px solid var(--oc-color-border);
+}
+
+/* ==========================================================================
+   Toast / 通知
+   ========================================================================== */
+.oc-toast-container {
+  position: fixed;
+  bottom: var(--oc-spacing-6);
+  right: var(--oc-spacing-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--oc-spacing-3);
+  z-index: var(--oc-z-toast);
+}
+
+.oc-toast {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-spacing-3);
+  min-width: 300px;
+  max-width: 450px;
+  padding: var(--oc-spacing-4);
+  background: var(--oc-color-bg-elevated);
+  border-radius: var(--oc-radius-lg);
+  box-shadow: var(--oc-shadow-lg);
+  animation: slideInRight var(--oc-transition-normal);
+}
+
+.oc-toast-icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+}
+
+.oc-toast-content {
+  flex: 1;
+}
+
+.oc-toast-title {
+  font-weight: var(--oc-font-weight-semibold);
+  margin-bottom: var(--oc-spacing-1);
+}
+
+.oc-toast-message {
+  font-size: var(--oc-font-size-sm);
+  color: var(--oc-color-text-muted);
+}
+
+/* ==========================================================================
+   Sidebar Navigation / 侧边导航
+   ========================================================================== */
+.oc-sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: var(--oc-sidebar-width);
+  background: var(--oc-color-bg-elevated);
+  border-right: 1px solid var(--oc-color-border);
+  display: flex;
+  flex-direction: column;
+  z-index: var(--oc-z-fixed);
+  transition: width var(--oc-transition-normal);
+}
+
+.oc-sidebar-collapsed {
+  width: var(--oc-sidebar-collapsed-width);
+}
+
+.oc-sidebar-header {
+  height: var(--oc-header-height);
+  display: flex;
+  align-items: center;
+  padding: 0 var(--oc-spacing-4);
+  border-bottom: 1px solid var(--oc-color-border);
+}
+
+.oc-sidebar-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-spacing-3);
+}
+
+.oc-sidebar-nav {
+  flex: 1;
+  padding: var(--oc-spacing-4) var(--oc-spacing-2);
+  overflow-y: auto;
+}
+
+.oc-sidebar-group {
+  margin-bottom: var(--oc-spacing-4);
+}
+
+.oc-sidebar-group-title {
+  padding: var(--oc-spacing-2) var(--oc-spacing-3);
+  font-size: var(--oc-font-size-xs);
+  font-weight: var(--oc-font-weight-semibold);
+  color: var(--oc-color-text-subtle);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.oc-sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: var(--oc-spacing-3);
+  padding: var(--oc-spacing-3) var(--oc-spacing-3);
+  font-size: var(--oc-font-size-sm);
+  font-weight: var(--oc-font-weight-medium);
+  color: var(--oc-color-text-muted);
+  border-radius: var(--oc-radius-md);
+  cursor: pointer;
+  transition: all var(--oc-transition-fast);
+  text-decoration: none;
+}
+
+.oc-sidebar-item:hover {
+  background: var(--oc-color-bg-subtle);
+  color: var(--oc-color-text);
+}
+
+.oc-sidebar-item-active {
+  background: var(--oc-color-primary-50);
+  color: var(--oc-color-primary-700);
+}
+
+[data-theme="dark"] .oc-sidebar-item-active {
+  background: var(--oc-color-primary-900 / 0.3);
+  color: var(--oc-color-primary-400);
+}
+
+.oc-sidebar-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.oc-sidebar-label {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.oc-sidebar-collapsed .oc-sidebar-label {
+  display: none;
+}
+
+.oc-sidebar-badge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 6px;
+  font-size: 11px;
+  font-weight: var(--oc-font-weight-semibold);
+  background: var(--oc-color-error);
+  color: white;
+  border-radius: var(--oc-radius-full);
+}
+
+/* ==========================================================================
+   Status Indicator / 状态指示器
+   ========================================================================== */
+.oc-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--oc-spacing-2);
+}
+
+.oc-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  animation: pulse 2s infinite;
+}
+
+.oc-status-dot-success {
+  background: var(--oc-color-success);
+}
+
+.oc-status-dot-warning {
+  background: var(--oc-color-warning);
+}
+
+.oc-status-dot-error {
+  background: var(--oc-color-error);
+}
+
+.oc-status-dot-offline {
+  background: var(--oc-color-neutral-400);
+  animation: none;
+}
+
+/* ==========================================================================
+   Form Group / 表单组
+   ========================================================================== */
+.oc-form-group {
+  margin-bottom: var(--oc-spacing-4);
+}
+
+.oc-form-label {
+  display: block;
+  margin-bottom: var(--oc-spacing-2);
+  font-size: var(--oc-font-size-sm);
+  font-weight: var(--oc-font-weight-medium);
+  color: var(--oc-color-text);
+}
+
+.oc-form-hint {
+  margin-top: var(--oc-spacing-1);
+  font-size: var(--oc-font-size-xs);
+  color: var(--oc-color-text-subtle);
+}
+
+.oc-form-error {
+  margin-top: var(--oc-spacing-1);
+  font-size: var(--oc-font-size-xs);
+  color: var(--oc-color-error);
+}
+
+/* ==========================================================================
+   Animations / 动画
+   ========================================================================== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -45%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Loading Spinner */
+.oc-spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--oc-color-border);
+  border-top-color: var(--oc-color-primary-600);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+.oc-spinner-sm {
+  width: 16px;
+  height: 16px;
+}
+
+.oc-spinner-lg {
+  width: 40px;
+  height: 40px;
+  border-width: 3px;
+}
+
+/* ==========================================================================
+   Utility Classes / 工具类
+   ========================================================================== */
+.oc-flex { display: flex; }
+.oc-flex-col { flex-direction: column; }
+.oc-items-center { align-items: center; }
+.oc-justify-center { justify-content: center; }
+.oc-justify-between { justify-content: space-between; }
+.oc-gap-1 { gap: var(--oc-spacing-1); }
+.oc-gap-2 { gap: var(--oc-spacing-2); }
+.oc-gap-3 { gap: var(--oc-spacing-3); }
+.oc-gap-4 { gap: var(--oc-spacing-4); }
+
+.oc-text-center { text-align: center; }
+.oc-text-left { text-align: left; }
+.oc-text-right { text-align: right; }
+
+.oc-text-xs { font-size: var(--oc-font-size-xs); }
+.oc-text-sm { font-size: var(--oc-font-size-sm); }
+.oc-text-base { font-size: var(--oc-font-size-base); }
+.oc-text-lg { font-size: var(--oc-font-size-lg); }
+.oc-text-xl { font-size: var(--oc-font-size-xl); }
+
+.oc-text-muted { color: var(--oc-color-text-muted); }
+.oc-text-primary { color: var(--oc-color-primary-600); }
+.oc-text-success { color: var(--oc-color-success); }
+.oc-text-error { color: var(--oc-color-error); }
+.oc-text-warning { color: var(--oc-color-warning); }
+
+.oc-font-medium { font-weight: var(--oc-font-weight-medium); }
+.oc-font-semibold { font-weight: var(--oc-font-weight-semibold); }
+.oc-font-bold { font-weight: var(--oc-font-weight-bold); }
+
+.oc-mt-1 { margin-top: var(--oc-spacing-1); }
+.oc-mt-2 { margin-top: var(--oc-spacing-2); }
+.oc-mt-3 { margin-top: var(--oc-spacing-3); }
+.oc-mt-4 { margin-top: var(--oc-spacing-4); }
+
+.oc-mb-1 { margin-bottom: var(--oc-spacing-1); }
+.oc-mb-2 { margin-bottom: var(--oc-spacing-2); }
+.oc-mb-3 { margin-bottom: var(--oc-spacing-3); }
+.oc-mb-4 { margin-bottom: var(--oc-spacing-4); }
+
+.oc-p-2 { padding: var(--oc-spacing-2); }
+.oc-p-3 { padding: var(--oc-spacing-3); }
+.oc-p-4 { padding: var(--oc-spacing-4); }
+.oc-p-6 { padding: var(--oc-spacing-6); }
+
+.oc-w-full { width: 100%; }
+.oc-h-full { height: 100%; }
+
+.oc-hidden { display: none; }
+.oc-visible { visibility: visible; }
+.oc-invisible { visibility: hidden; }
+
+.oc-overflow-hidden { overflow: hidden; }
+.oc-overflow-auto { overflow: auto; }
+
+.oc-rounded { border-radius: var(--oc-radius-md); }
+.oc-rounded-lg { border-radius: var(--oc-radius-lg); }
+.oc-rounded-full { border-radius: var(--oc-radius-full); }
+
+.oc-shadow-sm { box-shadow: var(--oc-shadow-sm); }
+.oc-shadow-md { box-shadow: var(--oc-shadow-md); }
+.oc-shadow-lg { box-shadow: var(--oc-shadow-lg); }
+
+.oc-cursor-pointer { cursor: pointer; }
+.oc-cursor-not-allowed { cursor: not-allowed; }
+
+.oc-select-none { user-select: none; }
+.oc-select-text { user-select: text; }

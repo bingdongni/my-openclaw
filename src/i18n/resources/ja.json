@@ -1,0 +1,195 @@
+{
+  "app": {
+    "name": "OpenClaw",
+    "description": "AIアシスタントプラットフォーム"
+  },
+  "cli": {
+    "help": "ヘルプ",
+    "version": "バージョン",
+    "usage": "使用方法",
+    "options": "オプション",
+    "commands": "コマンド",
+    "examples": "例",
+    "seeAlso": "関連項目",
+    "learnMore": "詳細については",
+    "error": "エラー",
+    "warning": "警告",
+    "info": "情報",
+    "success": "成功"
+  },
+  "common": {
+    "yes": "はい",
+    "no": "いいえ",
+    "ok": "OK",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "add": "追加",
+    "remove": "削除",
+    "list": "一覧",
+    "show": "表示",
+    "hide": "非表示",
+    "enable": "有効化",
+    "disable": "無効化",
+    "start": "開始",
+    "stop": "停止",
+    "restart": "再起動",
+    "reload": "再読み込み",
+    "update": "更新",
+    "install": "インストール",
+    "uninstall": "アンインストール",
+    "run": "実行",
+    "execute": "実行",
+    "check": "確認",
+    "search": "検索",
+    "configure": "設定",
+    "init": "初期化",
+    "reset": "リセット",
+    "clear": "クリア",
+    "exit": "終了",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ",
+    "done": "完了",
+    "loading": "読み込み中...",
+    "processing": "処理中...",
+    "waiting": "待機中...",
+    "ready": "準備完了",
+    "notFound": "見つかりません",
+    "invalid": "無効",
+    "required": "必須",
+    "optional": "任意"
+  },
+  "errors": {
+    "notFound": "{{resource}}が見つかりません",
+    "invalidParam": "無効なパラメータ: {{param}}",
+    "missingParam": "必須パラメータがありません: {{param}}",
+    "connectionFailed": "接続に失敗しました",
+    "timeout": "タイムアウト",
+    "unauthorized": "認証されていません",
+    "forbidden": "アクセスが禁止されています",
+    "serverError": "サーバーエラー",
+    "unknown": "不明なエラーが発生しました",
+    "notImplemented": "未実装",
+    "deprecated": "この機能は廃止されました",
+    "rateLimited": "リクエストが多すぎます。後でもう一度お試しください"
+  },
+  "errors.tool": {
+    "notFound": "ツールが見つかりません: {{name}}",
+    "executionFailed": "ツールの実行に失敗しました: {{message}}",
+    "timeout": "ツールの実行がタイムアウトしました",
+    "invalidParams": "無効なツールパラメータ"
+  },
+  "errors.mcp": {
+    "serverNotFound": "MCPサーバーが見つかりません: {{name}}",
+    "connectionFailed": "MCP接続に失敗しました: {{message}}",
+    "serverError": "MCPサーバーエラー: {{message}}",
+    "transportError": "MCPトランスポートエラー"
+  },
+  "errors.config": {
+    "notFound": "設定ファイルが見つかりません",
+    "invalid": "無効な設定",
+    "parseError": "設定の解析に失敗しました: {{message}}"
+  },
+  "config": {
+    "title": "設定",
+    "set": "設定する",
+    "get": "設定を取得",
+    "list": "設定の一覧",
+    "reset": "設定をリセット",
+    "key": "キー",
+    "value": "値",
+    "description": "説明"
+  },
+  "channels": {
+    "title": "チャンネル",
+    "add": "チャンネルを追加",
+    "remove": "チャンネルを削除",
+    "list": "チャンネルの一覧",
+    "status": "チャンネルの状態",
+    "connected": "接続済み",
+    "disconnected": "切断済み",
+    "connecting": "接続中..."
+  },
+  "skills": {
+    "title": "スキル",
+    "list": "スキルの一覧",
+    "install": "スキルをインストール",
+    "uninstall": "スキルをアンインストール",
+    "info": "スキル情報",
+    "check": "スキルの状態を確認",
+    "enabled": "有効",
+    "disabled": "無効",
+    "eligible": "対象",
+    "notEligible": "対象外",
+    "missingDeps": "依存関係が不足"
+  },
+  "agents": {
+    "title": "エージェント",
+    "create": "エージェントを作成",
+    "delete": "エージェントを削除",
+    "list": "エージェントの一覧",
+    "start": "エージェントを開始",
+    "stop": "エージェントを停止",
+    "restart": "エージェントを再起動",
+    "status": "エージェントの状態",
+    "running": "実行中",
+    "stopped": "停止中",
+    "error": "エラー"
+  },
+  "messages": {
+    "send": "メッセージを送信",
+    "receive": "メッセージを受信",
+    "history": "メッセージ履歴",
+    "noMessages": "メッセージがありません"
+  },
+  "models": {
+    "title": "モデル",
+    "list": "モデルの一覧",
+    "select": "モデルを選択",
+    "default": "デフォルトモデル",
+    "notAvailable": "モデルが利用できません"
+  },
+  "gateway": {
+    "title": "ゲートウェイ",
+    "start": "ゲートウェイを開始",
+    "stop": "ゲートウェイを停止",
+    "restart": "ゲートウェイを再起動",
+    "status": "ゲートウェイの状態",
+    "running": "ゲートウェイ実行中",
+    "stopped": "ゲートウェイ停止中"
+  },
+  "auth": {
+    "title": "認証",
+    "login": "ログイン",
+    "logout": "ログアウト",
+    "profile": "プロフィール",
+    "token": "トークン",
+    "expired": "トークンが期限切れです",
+    "invalid": "無効な認証情報"
+  },
+  "mcp": {
+    "title": "MCPサーバー",
+    "add": "MCPサーバーを追加",
+    "remove": "MCPサーバーを削除",
+    "list": "MCPサーバーの一覧",
+    "connect": "接続",
+    "disconnect": "切断",
+    "status": "接続状態"
+  },
+  "memory": {
+    "title": "メモリ",
+    "status": "メモリの状態",
+    "clear": "メモリをクリア",
+    "export": "メモリをエクスポート",
+    "import": "メモリをインポート"
+  },
+  "doctor": {
+    "title": "診断",
+    "check": "診断を実行",
+    "fix": "問題を修正",
+    "healthy": "システムは正常です",
+    "issuesFound": "{{count}}件の問題が見つかりました"
+  }
+}

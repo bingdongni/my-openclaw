@@ -1,0 +1,195 @@
+{
+  "app": {
+    "name": "OpenClaw",
+    "description": "KI-Assistenten-Plattform"
+  },
+  "cli": {
+    "help": "Hilfe",
+    "version": "Version",
+    "usage": "Verwendung",
+    "options": "Optionen",
+    "commands": "Befehle",
+    "examples": "Beispiele",
+    "seeAlso": "Siehe auch",
+    "learnMore": "Weitere Informationen unter",
+    "error": "Fehler",
+    "warning": "Warnung",
+    "info": "Information",
+    "success": "Erfolg"
+  },
+  "common": {
+    "yes": "Ja",
+    "no": "Nein",
+    "ok": "OK",
+    "cancel": "Abbrechen",
+    "save": "Speichern",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "add": "Hinzufügen",
+    "remove": "Entfernen",
+    "list": "Auflisten",
+    "show": "Anzeigen",
+    "hide": "Ausblenden",
+    "enable": "Aktivieren",
+    "disable": "Deaktivieren",
+    "start": "Starten",
+    "stop": "Stoppen",
+    "restart": "Neustarten",
+    "reload": "Neu laden",
+    "update": "Aktualisieren",
+    "install": "Installieren",
+    "uninstall": "Deinstallieren",
+    "run": "Ausführen",
+    "execute": "Ausführen",
+    "check": "Überprüfen",
+    "search": "Suchen",
+    "configure": "Konfigurieren",
+    "init": "Initialisieren",
+    "reset": "Zurücksetzen",
+    "clear": "Leeren",
+    "exit": "Beenden",
+    "back": "Zurück",
+    "next": "Weiter",
+    "previous": "Zurück",
+    "done": "Fertig",
+    "loading": "Laden...",
+    "processing": "Verarbeitung...",
+    "waiting": "Warten...",
+    "ready": "Bereit",
+    "notFound": "Nicht gefunden",
+    "invalid": "Ungültig",
+    "required": "Erforderlich",
+    "optional": "Optional"
+  },
+  "errors": {
+    "notFound": "{{resource}} nicht gefunden",
+    "invalidParam": "Ungültiger Parameter: {{param}}",
+    "missingParam": "Fehlender erforderlicher Parameter: {{param}}",
+    "connectionFailed": "Verbindung fehlgeschlagen",
+    "timeout": "Zeitüberschreitung",
+    "unauthorized": "Nicht autorisiert",
+    "forbidden": "Zugriff verboten",
+    "serverError": "Serverfehler",
+    "unknown": "Ein unbekannter Fehler ist aufgetreten",
+    "notImplemented": "Nicht implementiert",
+    "deprecated": "Diese Funktion ist veraltet",
+    "rateLimited": "Zu viele Anfragen, bitte später erneut versuchen"
+  },
+  "errors.tool": {
+    "notFound": "Werkzeug nicht gefunden: {{name}}",
+    "executionFailed": "Werkzeugausführung fehlgeschlagen: {{message}}",
+    "timeout": "Werkzeugausführung Zeitüberschreitung",
+    "invalidParams": "Ungültige Werkzeugparameter"
+  },
+  "errors.mcp": {
+    "serverNotFound": "MCP-Server nicht gefunden: {{name}}",
+    "connectionFailed": "MCP-Verbindung fehlgeschlagen: {{message}}",
+    "serverError": "MCP-Serverfehler: {{message}}",
+    "transportError": "MCP-Transportfehler"
+  },
+  "errors.config": {
+    "notFound": "Konfigurationsdatei nicht gefunden",
+    "invalid": "Ungültige Konfiguration",
+    "parseError": "Konfigurationsanalyse fehlgeschlagen: {{message}}"
+  },
+  "config": {
+    "title": "Konfiguration",
+    "set": "Konfiguration festlegen",
+    "get": "Konfiguration abrufen",
+    "list": "Konfiguration auflisten",
+    "reset": "Konfiguration zurücksetzen",
+    "key": "Schlüssel",
+    "value": "Wert",
+    "description": "Beschreibung"
+  },
+  "channels": {
+    "title": "Kanäle",
+    "add": "Kanal hinzufügen",
+    "remove": "Kanal entfernen",
+    "list": "Kanäle auflisten",
+    "status": "Kanalstatus",
+    "connected": "Verbunden",
+    "disconnected": "Getrennt",
+    "connecting": "Verbinden..."
+  },
+  "skills": {
+    "title": "Fähigkeiten",
+    "list": "Fähigkeiten auflisten",
+    "install": "Fähigkeit installieren",
+    "uninstall": "Fähigkeit deinstallieren",
+    "info": "Fähigkeitsinformationen",
+    "check": "Fähigkeitenstatus überprüfen",
+    "enabled": "Aktiviert",
+    "disabled": "Deaktiviert",
+    "eligible": "Berechtigt",
+    "notEligible": "Nicht berechtigt",
+    "missingDeps": "Fehlende Abhängigkeiten"
+  },
+  "agents": {
+    "title": "Agenten",
+    "create": "Agent erstellen",
+    "delete": "Agent löschen",
+    "list": "Agenten auflisten",
+    "start": "Agent starten",
+    "stop": "Agent stoppen",
+    "restart": "Agent neustarten",
+    "status": "Agentenstatus",
+    "running": "Läuft",
+    "stopped": "Gestoppt",
+    "error": "Fehler"
+  },
+  "messages": {
+    "send": "Nachricht senden",
+    "receive": "Nachricht empfangen",
+    "history": "Nachrichtenverlauf",
+    "noMessages": "Keine Nachrichten"
+  },
+  "models": {
+    "title": "Modelle",
+    "list": "Modelle auflisten",
+    "select": "Modell auswählen",
+    "default": "Standardmodell",
+    "notAvailable": "Modell nicht verfügbar"
+  },
+  "gateway": {
+    "title": "Gateway",
+    "start": "Gateway starten",
+    "stop": "Gateway stoppen",
+    "restart": "Gateway neustarten",
+    "status": "Gateway-Status",
+    "running": "Gateway läuft",
+    "stopped": "Gateway gestoppt"
+  },
+  "auth": {
+    "title": "Authentifizierung",
+    "login": "Anmelden",
+    "logout": "Abmelden",
+    "profile": "Profil",
+    "token": "Token",
+    "expired": "Token abgelaufen",
+    "invalid": "Ungültige Anmeldedaten"
+  },
+  "mcp": {
+    "title": "MCP-Server",
+    "add": "MCP-Server hinzufügen",
+    "remove": "MCP-Server entfernen",
+    "list": "MCP-Server auflisten",
+    "connect": "Verbinden",
+    "disconnect": "Trennen",
+    "status": "Verbindungsstatus"
+  },
+  "memory": {
+    "title": "Speicher",
+    "status": "Speicherstatus",
+    "clear": "Speicher leeren",
+    "export": "Speicher exportieren",
+    "import": "Speicher importieren"
+  },
+  "doctor": {
+    "title": "Diagnose",
+    "check": "Diagnose ausführen",
+    "fix": "Probleme beheben",
+    "healthy": "System ist gesund",
+    "issuesFound": "{{count}} Problem(e) gefunden"
+  }
+}

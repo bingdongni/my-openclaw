@@ -1,0 +1,195 @@
+{
+  "app": {
+    "name": "OpenClaw",
+    "description": "AI助手平台"
+  },
+  "cli": {
+    "help": "說明",
+    "version": "版本",
+    "usage": "用法",
+    "options": "選項",
+    "commands": "命令",
+    "examples": "範例",
+    "seeAlso": "另請參閱",
+    "learnMore": "深入了解，請訪問",
+    "error": "錯誤",
+    "warning": "警告",
+    "info": "資訊",
+    "success": "成功"
+  },
+  "common": {
+    "yes": "是",
+    "no": "否",
+    "ok": "確定",
+    "cancel": "取消",
+    "save": "儲存",
+    "delete": "刪除",
+    "edit": "編輯",
+    "add": "新增",
+    "remove": "移除",
+    "list": "列出",
+    "show": "顯示",
+    "hide": "隱藏",
+    "enable": "啟用",
+    "disable": "停用",
+    "start": "啟動",
+    "stop": "停止",
+    "restart": "重新啟動",
+    "reload": "重新載入",
+    "update": "更新",
+    "install": "安裝",
+    "uninstall": "解除安裝",
+    "run": "執行",
+    "execute": "執行",
+    "check": "檢查",
+    "search": "搜尋",
+    "configure": "設定",
+    "init": "初始化",
+    "reset": "重設",
+    "clear": "清除",
+    "exit": "離開",
+    "back": "返回",
+    "next": "下一步",
+    "previous": "上一步",
+    "done": "完成",
+    "loading": "載入中...",
+    "processing": "處理中...",
+    "waiting": "等待中...",
+    "ready": "就緒",
+    "notFound": "找不到",
+    "invalid": "無效",
+    "required": "必填",
+    "optional": "選填"
+  },
+  "errors": {
+    "notFound": "找不到{{resource}}",
+    "invalidParam": "無效參數：{{param}}",
+    "missingParam": "缺少必填參數：{{param}}",
+    "connectionFailed": "連線失敗",
+    "timeout": "請求逾時",
+    "unauthorized": "未經授權",
+    "forbidden": "禁止存取",
+    "serverError": "伺服器錯誤",
+    "unknown": "發生未知錯誤",
+    "notImplemented": "未實作",
+    "deprecated": "此功能已棄用",
+    "rateLimited": "請求過於頻繁，請稍後重試"
+  },
+  "errors.tool": {
+    "notFound": "找不到工具：{{name}}",
+    "executionFailed": "工具執行失敗：{{message}}",
+    "timeout": "工具執行逾時",
+    "invalidParams": "無效的工具參數"
+  },
+  "errors.mcp": {
+    "serverNotFound": "找不到MCP伺服器：{{name}}",
+    "connectionFailed": "MCP連線失敗：{{message}}",
+    "serverError": "MCP伺服器錯誤：{{message}}",
+    "transportError": "MCP傳輸錯誤"
+  },
+  "errors.config": {
+    "notFound": "找不到設定檔",
+    "invalid": "無效設定",
+    "parseError": "解析設定失敗：{{message}}"
+  },
+  "config": {
+    "title": "設定",
+    "set": "設定設定值",
+    "get": "取得設定值",
+    "list": "列出設定值",
+    "reset": "重設設定",
+    "key": "鍵",
+    "value": "值",
+    "description": "描述"
+  },
+  "channels": {
+    "title": "頻道",
+    "add": "新增頻道",
+    "remove": "移除頻道",
+    "list": "列出頻道",
+    "status": "頻道狀態",
+    "connected": "已連線",
+    "disconnected": "已中斷連線",
+    "connecting": "連線中..."
+  },
+  "skills": {
+    "title": "技能",
+    "list": "列出技能",
+    "install": "安裝技能",
+    "uninstall": "解除安裝技能",
+    "info": "技能資訊",
+    "check": "檢查技能狀態",
+    "enabled": "已啟用",
+    "disabled": "已停用",
+    "eligible": "符合資格",
+    "notEligible": "不符合資格",
+    "missingDeps": "缺少相依項目"
+  },
+  "agents": {
+    "title": "代理",
+    "create": "建立代理",
+    "delete": "刪除代理",
+    "list": "列出代理",
+    "start": "啟動代理",
+    "stop": "停止代理",
+    "restart": "重新啟動代理",
+    "status": "代理狀態",
+    "running": "執行中",
+    "stopped": "已停止",
+    "error": "錯誤"
+  },
+  "messages": {
+    "send": "傳送訊息",
+    "receive": "接收訊息",
+    "history": "訊息歷史",
+    "noMessages": "無訊息"
+  },
+  "models": {
+    "title": "模型",
+    "list": "列出模型",
+    "select": "選擇模型",
+    "default": "預設模型",
+    "notAvailable": "模型不可用"
+  },
+  "gateway": {
+    "title": "閘道",
+    "start": "啟動閘道",
+    "stop": "停止閘道",
+    "restart": "重新啟動閘道",
+    "status": "閘道狀態",
+    "running": "閘道執行中",
+    "stopped": "閘道已停止"
+  },
+  "auth": {
+    "title": "驗證",
+    "login": "登入",
+    "logout": "登出",
+    "profile": "個人檔案",
+    "token": "權杖",
+    "expired": "權杖已過期",
+    "invalid": "無效的認證資料"
+  },
+  "mcp": {
+    "title": "MCP伺服器",
+    "add": "新增MCP伺服器",
+    "remove": "移除MCP伺服器",
+    "list": "列出MCP伺服器",
+    "connect": "連線",
+    "disconnect": "中斷連線",
+    "status": "連線狀態"
+  },
+  "memory": {
+    "title": "記憶體",
+    "status": "記憶體狀態",
+    "clear": "清除記憶體",
+    "export": "匯出記憶體",
+    "import": "匯入記憶體"
+  },
+  "doctor": {
+    "title": "診斷",
+    "check": "執行診斷",
+    "fix": "修復問題",
+    "healthy": "系統健康",
+    "issuesFound": "發現{{count}}個問題"
+  }
+}

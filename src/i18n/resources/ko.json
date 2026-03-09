@@ -1,0 +1,195 @@
+{
+  "app": {
+    "name": "OpenClaw",
+    "description": "AI 어시스턴트 플랫폼"
+  },
+  "cli": {
+    "help": "도움말",
+    "version": "버전",
+    "usage": "사용법",
+    "options": "옵션",
+    "commands": "명령어",
+    "examples": "예제",
+    "seeAlso": "참조",
+    "learnMore": "자세한 내용은",
+    "error": "오류",
+    "warning": "경고",
+    "info": "정보",
+    "success": "성공"
+  },
+  "common": {
+    "yes": "예",
+    "no": "아니오",
+    "ok": "확인",
+    "cancel": "취소",
+    "save": "저장",
+    "delete": "삭제",
+    "edit": "편집",
+    "add": "추가",
+    "remove": "제거",
+    "list": "목록",
+    "show": "표시",
+    "hide": "숨기기",
+    "enable": "활성화",
+    "disable": "비활성화",
+    "start": "시작",
+    "stop": "중지",
+    "restart": "재시작",
+    "reload": "새로고침",
+    "update": "업데이트",
+    "install": "설치",
+    "uninstall": "제거",
+    "run": "실행",
+    "execute": "실행",
+    "check": "확인",
+    "search": "검색",
+    "configure": "구성",
+    "init": "초기화",
+    "reset": "초기화",
+    "clear": "지우기",
+    "exit": "종료",
+    "back": "뒤로",
+    "next": "다음",
+    "previous": "이전",
+    "done": "완료",
+    "loading": "로딩 중...",
+    "processing": "처리 중...",
+    "waiting": "대기 중...",
+    "ready": "준비 완료",
+    "notFound": "찾을 수 없음",
+    "invalid": "유효하지 않음",
+    "required": "필수",
+    "optional": "선택"
+  },
+  "errors": {
+    "notFound": "{{resource}}을(를) 찾을 수 없음",
+    "invalidParam": "유효하지 않은 매개변수: {{param}}",
+    "missingParam": "필수 매개변수 누락: {{param}}",
+    "connectionFailed": "연결 실패",
+    "timeout": "시간 초과",
+    "unauthorized": "인증되지 않음",
+    "forbidden": "접근 금지",
+    "serverError": "서버 오류",
+    "unknown": "알 수 없는 오류가 발생했습니다",
+    "notImplemented": "구현되지 않음",
+    "deprecated": "이 기능은 더 이상 사용되지 않습니다",
+    "rateLimited": "요청이 너무 많습니다. 나중에 다시 시도해 주세요"
+  },
+  "errors.tool": {
+    "notFound": "도구를 찾을 수 없음: {{name}}",
+    "executionFailed": "도구 실행 실패: {{message}}",
+    "timeout": "도구 실행 시간 초과",
+    "invalidParams": "유효하지 않은 도구 매개변수"
+  },
+  "errors.mcp": {
+    "serverNotFound": "MCP 서버를 찾을 수 없음: {{name}}",
+    "connectionFailed": "MCP 연결 실패: {{message}}",
+    "serverError": "MCP 서버 오류: {{message}}",
+    "transportError": "MCP 전송 오류"
+  },
+  "errors.config": {
+    "notFound": "구성 파일을 찾을 수 없음",
+    "invalid": "유효하지 않은 구성",
+    "parseError": "구성 분석 실패: {{message}}"
+  },
+  "config": {
+    "title": "구성",
+    "set": "구성 설정",
+    "get": "구성 가져오기",
+    "list": "구성 목록",
+    "reset": "구성 초기화",
+    "key": "키",
+    "value": "값",
+    "description": "설명"
+  },
+  "channels": {
+    "title": "채널",
+    "add": "채널 추가",
+    "remove": "채널 제거",
+    "list": "채널 목록",
+    "status": "채널 상태",
+    "connected": "연결됨",
+    "disconnected": "연결 해제됨",
+    "connecting": "연결 중..."
+  },
+  "skills": {
+    "title": "스킬",
+    "list": "스킬 목록",
+    "install": "스킬 설치",
+    "uninstall": "스킬 제거",
+    "info": "스킬 정보",
+    "check": "스킬 상태 확인",
+    "enabled": "활성화됨",
+    "disabled": "비활성화됨",
+    "eligible": "자격 있음",
+    "notEligible": "자격 없음",
+    "missingDeps": "누락된 종속성"
+  },
+  "agents": {
+    "title": "에이전트",
+    "create": "에이전트 생성",
+    "delete": "에이전트 삭제",
+    "list": "에이전트 목록",
+    "start": "에이전트 시작",
+    "stop": "에이전트 중지",
+    "restart": "에이전트 재시작",
+    "status": "에이전트 상태",
+    "running": "실행 중",
+    "stopped": "중지됨",
+    "error": "오류"
+  },
+  "messages": {
+    "send": "메시지 보내기",
+    "receive": "메시지 받기",
+    "history": "메시지 기록",
+    "noMessages": "메시지 없음"
+  },
+  "models": {
+    "title": "모델",
+    "list": "모델 목록",
+    "select": "모델 선택",
+    "default": "기본 모델",
+    "notAvailable": "모델 사용 불가"
+  },
+  "gateway": {
+    "title": "게이트웨이",
+    "start": "게이트웨이 시작",
+    "stop": "게이트웨이 중지",
+    "restart": "게이트웨이 재시작",
+    "status": "게이트웨이 상태",
+    "running": "게이트웨이 실행 중",
+    "stopped": "게이트웨이 중지됨"
+  },
+  "auth": {
+    "title": "인증",
+    "login": "로그인",
+    "logout": "로그아웃",
+    "profile": "프로필",
+    "token": "토큰",
+    "expired": "토큰 만료됨",
+    "invalid": "유효하지 않은 자격 증명"
+  },
+  "mcp": {
+    "title": "MCP 서버",
+    "add": "MCP 서버 추가",
+    "remove": "MCP 서버 제거",
+    "list": "MCP 서버 목록",
+    "connect": "연결",
+    "disconnect": "연결 해제",
+    "status": "연결 상태"
+  },
+  "memory": {
+    "title": "메모리",
+    "status": "메모리 상태",
+    "clear": "메모리 지우기",
+    "export": "메모리 내보내기",
+    "import": "메모리 가져오기"
+  },
+  "doctor": {
+    "title": "진단",
+    "check": "진단 실행",
+    "fix": "문제 수정",
+    "healthy": "시스템 상태 양호",
+    "issuesFound": "{{count}}개의 문제 발견"
+  }
+}

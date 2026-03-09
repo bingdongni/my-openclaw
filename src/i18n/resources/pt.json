@@ -1,0 +1,195 @@
+{
+  "app": {
+    "name": "OpenClaw",
+    "description": "Plataforma de Assistente de IA"
+  },
+  "cli": {
+    "help": "Ajuda",
+    "version": "Versão",
+    "usage": "Uso",
+    "options": "Opções",
+    "commands": "Comandos",
+    "examples": "Exemplos",
+    "seeAlso": "Ver também",
+    "learnMore": "Saiba mais em",
+    "error": "Erro",
+    "warning": "Aviso",
+    "info": "Informação",
+    "success": "Sucesso"
+  },
+  "common": {
+    "yes": "Sim",
+    "no": "Não",
+    "ok": "OK",
+    "cancel": "Cancelar",
+    "save": "Salvar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "add": "Adicionar",
+    "remove": "Remover",
+    "list": "Listar",
+    "show": "Mostrar",
+    "hide": "Ocultar",
+    "enable": "Ativar",
+    "disable": "Desativar",
+    "start": "Iniciar",
+    "stop": "Parar",
+    "restart": "Reiniciar",
+    "reload": "Recarregar",
+    "update": "Atualizar",
+    "install": "Instalar",
+    "uninstall": "Desinstalar",
+    "run": "Executar",
+    "execute": "Executar",
+    "check": "Verificar",
+    "search": "Pesquisar",
+    "configure": "Configurar",
+    "init": "Inicializar",
+    "reset": "Redefinir",
+    "clear": "Limpar",
+    "exit": "Sair",
+    "back": "Voltar",
+    "next": "Próximo",
+    "previous": "Anterior",
+    "done": "Concluído",
+    "loading": "Carregando...",
+    "processing": "Processando...",
+    "waiting": "Aguardando...",
+    "ready": "Pronto",
+    "notFound": "Não encontrado",
+    "invalid": "Inválido",
+    "required": "Obrigatório",
+    "optional": "Opcional"
+  },
+  "errors": {
+    "notFound": "{{resource}} não encontrado",
+    "invalidParam": "Parâmetro inválido: {{param}}",
+    "missingParam": "Parâmetro obrigatório ausente: {{param}}",
+    "connectionFailed": "Falha na conexão",
+    "timeout": "Tempo limite excedido",
+    "unauthorized": "Não autorizado",
+    "forbidden": "Acesso proibido",
+    "serverError": "Erro do servidor",
+    "unknown": "Ocorreu um erro desconhecido",
+    "notImplemented": "Não implementado",
+    "deprecated": "Este recurso está obsoleto",
+    "rateLimited": "Muitas solicitações, tente novamente mais tarde"
+  },
+  "errors.tool": {
+    "notFound": "Ferramenta não encontrada: {{name}}",
+    "executionFailed": "Falha na execução da ferramenta: {{message}}",
+    "timeout": "Tempo limite de execução da ferramenta excedido",
+    "invalidParams": "Parâmetros de ferramenta inválidos"
+  },
+  "errors.mcp": {
+    "serverNotFound": "Servidor MCP não encontrado: {{name}}",
+    "connectionFailed": "Falha na conexão MCP: {{message}}",
+    "serverError": "Erro do servidor MCP: {{message}}",
+    "transportError": "Erro de transporte MCP"
+  },
+  "errors.config": {
+    "notFound": "Arquivo de configuração não encontrado",
+    "invalid": "Configuração inválida",
+    "parseError": "Falha ao analisar configuração: {{message}}"
+  },
+  "config": {
+    "title": "Configuração",
+    "set": "Definir configuração",
+    "get": "Obter configuração",
+    "list": "Listar configuração",
+    "reset": "Redefinir configuração",
+    "key": "Chave",
+    "value": "Valor",
+    "description": "Descrição"
+  },
+  "channels": {
+    "title": "Canais",
+    "add": "Adicionar canal",
+    "remove": "Remover canal",
+    "list": "Listar canais",
+    "status": "Status do canal",
+    "connected": "Conectado",
+    "disconnected": "Desconectado",
+    "connecting": "Conectando..."
+  },
+  "skills": {
+    "title": "Habilidades",
+    "list": "Listar habilidades",
+    "install": "Instalar habilidade",
+    "uninstall": "Desinstalar habilidade",
+    "info": "Informações da habilidade",
+    "check": "Verificar status das habilidades",
+    "enabled": "Ativado",
+    "disabled": "Desativado",
+    "eligible": "Elegível",
+    "notEligible": "Não elegível",
+    "missingDeps": "Dependências ausentes"
+  },
+  "agents": {
+    "title": "Agentes",
+    "create": "Criar agente",
+    "delete": "Excluir agente",
+    "list": "Listar agentes",
+    "start": "Iniciar agente",
+    "stop": "Parar agente",
+    "restart": "Reiniciar agente",
+    "status": "Status do agente",
+    "running": "Executando",
+    "stopped": "Parado",
+    "error": "Erro"
+  },
+  "messages": {
+    "send": "Enviar mensagem",
+    "receive": "Receber mensagem",
+    "history": "Histórico de mensagens",
+    "noMessages": "Nenhuma mensagem"
+  },
+  "models": {
+    "title": "Modelos",
+    "list": "Listar modelos",
+    "select": "Selecionar modelo",
+    "default": "Modelo padrão",
+    "notAvailable": "Modelo indisponível"
+  },
+  "gateway": {
+    "title": "Gateway",
+    "start": "Iniciar gateway",
+    "stop": "Parar gateway",
+    "restart": "Reiniciar gateway",
+    "status": "Status do gateway",
+    "running": "Gateway em execução",
+    "stopped": "Gateway parado"
+  },
+  "auth": {
+    "title": "Autenticação",
+    "login": "Entrar",
+    "logout": "Sair",
+    "profile": "Perfil",
+    "token": "Token",
+    "expired": "Token expirado",
+    "invalid": "Credenciais inválidas"
+  },
+  "mcp": {
+    "title": "Servidores MCP",
+    "add": "Adicionar servidor MCP",
+    "remove": "Remover servidor MCP",
+    "list": "Listar servidores MCP",
+    "connect": "Conectar",
+    "disconnect": "Desconectar",
+    "status": "Status da conexão"
+  },
+  "memory": {
+    "title": "Memória",
+    "status": "Status da memória",
+    "clear": "Limpar memória",
+    "export": "Exportar memória",
+    "import": "Importar memória"
+  },
+  "doctor": {
+    "title": "Diagnóstico",
+    "check": "Executar diagnósticos",
+    "fix": "Corrigir problemas",
+    "healthy": "Sistema saudável",
+    "issuesFound": "{{count}} problema(s) encontrado(s)"
+  }
+}
